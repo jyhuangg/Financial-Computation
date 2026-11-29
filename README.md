@@ -1,8 +1,6 @@
-# Financial-Computation
-* 姓名：黃靖媛
-* 授課教師: 王之彥教授
+# Financial Computation
 
-Python implementations of option pricing models from **Financial Computation**, a course at National Taiwan University (Spring 2024). The projects cover closed-form pricing, Monte Carlo simulation, and binomial tree models for vanilla and exotic options.
+Python implementations of option pricing models from **Financial Computation**, a graduate-level course at National Taiwan University (Spring 2024). The projects cover closed-form pricing, Monte Carlo simulation, and binomial tree models for vanilla and exotic options.
 
 | # | Project | Methods |
 |---|---|---|
@@ -23,7 +21,7 @@ Prices an option with a trapezoidal payoff defined by four strike prices (K₁ <
 
 | S₀ | r | q | σ | T | K₁, K₂, K₃, K₄ | Closed-Form Value | Monte Carlo 95% CI |
 |---|---|---|---|---|---|---|---|
-| 100 | 5% | 2% | 50% | 0.4 | 90, 98, 102, 104 | 0.9013 | (0.8471, 0.9380) |
+| 100 | 5% | 2% | 50% | 0.4 | 90, 98, 102, 104 | 0.9013 | (0.8685, 0.9445) |
 
 ---
 
@@ -41,7 +39,7 @@ Parameters: S₀ = 50, K = 50, r = 10%, q = 5%, σ = 40%, T = 0.5.
 | Method | European Call | European Put | American Call | American Put |
 |---|---|---|---|---|
 | Black-Scholes | 6.0396 | 4.8356 | – | – |
-| Monte Carlo | 6.0671 | 4.8191 | – | – |
+| Monte Carlo | 6.0458 | 4.8295 | – | – |
 | CRR binomial tree (n = 100) | 6.0260 | 4.8220 | 6.0262 | 4.9795 |
 | CRR, one column vector (n = 500) | 6.0369 | 4.8329 | 6.0371 | 4.9859 |
 | Combinatorial method (n = 5,000) | 6.0393 | 4.8353 | – | – |
@@ -64,9 +62,9 @@ Parameters: 5 assets, S₀ = 95, K = 100, r = 10%, q = 5%, σ = 50%, ρ = 0.5, T
 
 | Method | Option Value | 95% CI | CI Width |
 |---|---|---|---|
-| Cholesky decomposition | 30.3883 | (29.6989, 31.0777) | 1.379 |
-| + Antithetic variates & moment matching | 30.3904 | (30.2759, 30.5049) | 0.229 |
-| + Inverse Cholesky (Wang, 2008) | 30.3745 | (30.2614, 30.4876) | 0.226 |
+| Cholesky decomposition | 30.2451 | (29.5117, 30.9784) | 1.467 |
+| + Antithetic variates & moment matching | 30.3613 | (30.1802, 30.5424) | 0.362 |
+| + Inverse Cholesky (Wang, 2008) | 30.3567 | (30.2423, 30.4711) | 0.229 |
 
 Variance reduction narrowed the 95% confidence interval by about 84%.
 
@@ -101,13 +99,7 @@ Prices a European arithmetic average call, whose payoff depends on the average s
 
 $$\text{Payoff}_\tau = \max(S_{\text{ave},\tau} - K,\ 0)$$
 
-- **Monte Carlo simulation:** Simulates daily price paths and computes the running average, including the average already observed before the valuation date.
-
-Parameters: S_t = 50, K = 50, r = 10%, q = 5%, σ = 80%, t = 0.25, T = 0.5, S_ave,t = 50, n = 100; 10,000 simulations × 20 repetitions.
-
-| Method | Option Value | 95% CI |
-|---|---|---|
-| Monte Carlo simulation | 2.3242 | (2.2577, 2.3906) |
+- **Monte Carlo simulation:** Simulates price paths and computes the running average, including the average already observed before the valuation date.
 
 ---
 
