@@ -6,11 +6,11 @@ Python implementations of option pricing models from **Financial Computation**, 
 
 | # | Project | Methods |
 |---|---|---|
-| 1 | [Closed-Form Option Pricing](HW1_Closed_Form_Option) | Martingale pricing, Monte Carlo simulation |
-| 2 | [Vanilla Option Pricing](HW2_Vanilla_Options) | Black-Scholes, Monte Carlo, CRR binomial tree, combinatorial method |
-| 3 | [Rainbow Option Pricing](HW3_Rainbow_Option) | Monte Carlo with Cholesky decomposition and variance reduction |
-| 4 | [Lookback Put Option Pricing](HW4_Lookback_Put) | CRR binomial tree, Monte Carlo, Cheuk and Vorst (1997) |
-| 5 | [Arithmetic Average Call Pricing](HW5_Arithmetic_Average_Call) | Monte Carlo simulation |
+| 1 | [Closed-Form Option Pricing](HW1_Closed_Form_Option.ipynb) | Martingale pricing, Monte Carlo simulation |
+| 2 | [Vanilla Option Pricing](HW2_Vanilla_Options.ipynb) | Black-Scholes, Monte Carlo, CRR binomial tree, combinatorial method |
+| 3 | [Rainbow Option Pricing](HW3_Rainbow_Option.ipynb) | Monte Carlo with Cholesky decomposition and variance reduction |
+| 4 | [Lookback Put Option Pricing](HW4_Lookback_Put.ipynb) | CRR binomial tree, Monte Carlo, Cheuk and Vorst (1997) |
+| 5 | [Arithmetic Average Call Pricing](HW5_Arithmetic_Average_Call.ipynb) | Monte Carlo simulation |
 
 ---
 
